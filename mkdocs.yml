@@ -1,0 +1,9 @@
+site_name: Check your HVAC quote before you sign
+site_description: "QuoteLoupe is a free, private HVAC quote checker that scores AC, furnace, heat pump, mini split, and repair quotes for completeness and shows homeowners what is missing before they sign."
+site_author: Alex Smith
+site_url: https://quoteloupe.readthedocs.io/
+repo_url: https://github.com/quoteloupe/quoteloupe-docs
+theme:
+  name: readthedocs
+nav:
+  - Check your HVAC quote before you sign: index.md
